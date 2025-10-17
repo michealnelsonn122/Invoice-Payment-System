@@ -37,7 +37,6 @@
     burn-height: uint
   }
 )
-
 ;; Counter for invoices and payments
 (define-data-var invoice-counter uint u0)
 (define-data-var payment-counter uint u0)
