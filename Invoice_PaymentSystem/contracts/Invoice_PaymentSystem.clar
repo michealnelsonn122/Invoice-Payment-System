@@ -137,7 +137,6 @@
     (ok payment-id)
   )
 )
-
 ;; Pay partial invoice
 (define-public (pay-partial-invoice 
   (invoice-id uint)
