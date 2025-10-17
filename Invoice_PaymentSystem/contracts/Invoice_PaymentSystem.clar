@@ -184,7 +184,6 @@
     (ok payment-id)
   )
 )
-
 ;; Mark invoice as overdue (admin function)
 (define-public (mark-overdue (invoice-id uint))
   (let (
