@@ -242,7 +242,6 @@
 (define-read-only (get-current-height)
   (ok (var-get current-height))
 )
-
 ;; Get outstanding balance for an invoice
 (define-read-only (get-outstanding-balance (invoice-id uint))
   (let (
