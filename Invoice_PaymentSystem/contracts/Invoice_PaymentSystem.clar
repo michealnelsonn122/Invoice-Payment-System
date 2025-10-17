@@ -57,7 +57,6 @@
 )
 
 ;; ============== PUBLIC FUNCTIONS ==============
-
 ;; Create a new invoice
 (define-public (create-invoice 
   (vendor principal)
