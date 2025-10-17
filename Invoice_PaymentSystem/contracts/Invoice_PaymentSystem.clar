@@ -200,7 +200,6 @@
     (ok true)
   )
 )
-
 ;; Cancel invoice
 (define-public (cancel-invoice (invoice-id uint))
   (let (
